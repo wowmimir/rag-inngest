@@ -1,0 +1,61 @@
+# =========================
+# Python cache / bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+wheels/
+*.egg-info/
+
+# =========================
+# IDE / OS files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Project-specific runtime data
+# =========================
+
+# Vector DB / persistent storage (IMPORTANT)
+qdrant_storage/
+
+# Uploaded files / PDFs / user data
+uploads/
+
+# =========================
+# UV / modern Python tooling
+# =========================
+uv.lock
+
+# =========================
+# Logs (if you add later)
+# =========================
+*.log
+logs/
+
+# =========================
+# Misc
+# =========================
+*.sqlite3
